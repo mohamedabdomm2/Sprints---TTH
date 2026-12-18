@@ -1,20 +1,15 @@
 Assalamu alaikum Leila,
 
-I hope you're doing well. I have finalized the document metadata pipeline (`pipeline_code.ipynb`) and generated the clean export (`clean_export.csv`).
+The document metadata pipeline (pipeline_code.ipynb) is complete, and clean_export.csv is ready for your analytics tools.
 
-## Pipeline Overview
+Pipeline Summary: Parsed the raw metadata feed into dictionaries:
+- 24 valid records stored in bayan_metadata.db.
+- 2 malformed rows skipped.
+- 11 active records exported to clean_export.csv with standard comma-separated columns (id, language, status, word_count) and no trailing blank lines.
 
-1. **Raw Ingestion & Parsing:**
-2. **Database Setup & Insertion:**
-3. **Active Record Export:** 
+Error Handling & Lock Prevention: All database and export operations run inside a try / except block to catch and log errors without crashing, followed by a finally block that always closes the cursor and connection—even if an exception occurs—so the database is never left locked.
 
-## Error Handling & Database Lock Prevention
+Let me know if your team needs any adjustments to the export.
 
-- **`try / except sqlite3.Error`:** All SQLite operations and CSV export steps run inside a `try` block. If a `sqlite3.Error` occurs (such as a constraint or SQL issue), the `except` block logs a descriptive error message without crashing the notebook execution.
-
-## Output Readiness
-
-`clean_export.csv` is ready for your analytics and data science workflows, with column headers matching the `documents` schema and active records formatted cleanly. Please let me know if you need any adjustments to the schema, filtering, or export format.
-
-Best regards,  
+Best regards,
 Muhammed
