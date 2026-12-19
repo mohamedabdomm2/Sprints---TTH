@@ -1,300 +1,144 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=200&section=header&text=Sprints%20Tasks&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Practical%20tasks%20%E2%80%A2%20Refactoring%20%E2%80%A2%20Pipelines%20%E2%80%A2%20Git%20%E2%80%A2%20GenAI&descAlignY=60&descSize=16" alt="Sprints Tasks banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=180&section=header&text=Sprints%20Tasks&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=40" alt="Sprints Tasks banner"/>
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/SQLite-Pipeline-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-  <img src="https://img.shields.io/badge/Git-Workflow-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Gemini-API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
-  <img src="https://img.shields.io/badge/Tasks-4%20Completed-22C55E?style=for-the-badge" alt="Tasks completed"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
 </p>
 
-<p><i>A collection of hands-on deliverables from my <b>Sprints</b> program, from clean code to cloud-ready AI prototypes. 🚀</i></p>
+<p><i>Practical tasks and deliverables from my Sprints program. 🚀</i></p>
 
 </div>
 
 ---
 
-## 🧰 Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,sqlite,git,github,md,vscode&perline=6" alt="Tech stack icons"/>
-
-</div>
-
----
-
-## 🗺️ Program Roadmap
+## 🗺️ Overview
 
 ```mermaid
 flowchart LR
-    A([🏁 Sprints Program]) --> B["🧹 Task 1<br/>Refactoring"]
-    A --> C["🗄️ Task 2<br/>SQLite Pipeline"]
-    A --> D["🌿 Task 3<br/>Git Workflow"]
-    A --> E["🤖 Task 4<br/>GenAI Chatbot"]
-
-    B --> B1["Clean, modular,<br/>DRY Python"]
-    C --> C1["Fault-tolerant<br/>data handover"]
-    D --> D1["Distributed VCS<br/>migration plan"]
-    E --> E1["Strategy +<br/>Gemini prototype"]
-
-    style A fill:#6366F1,color:#fff,stroke:#4338CA
-    style B fill:#F59E0B,color:#fff,stroke:#B45309
-    style C fill:#10B981,color:#fff,stroke:#047857
-    style D fill:#EF4444,color:#fff,stroke:#B91C1C
-    style E fill:#8B5CF6,color:#fff,stroke:#6D28D9
+    A[Sprints Program] --> B[1. Refactoring]
+    A --> C[2. SQLite Pipeline]
+    A --> D[3. Git Workflow]
+    A --> E[4. GenAI Chatbot]
 ```
 
-## 📚 Table of Contents
-
-| # | Task | Client | Focus | Stack |
-|:-:|------|--------|-------|-------|
-| 1 | [Data Processing Refactor](#-task-1--refactoring-a-data-processing-script) | OmniCore Systems | Clean code, error handling | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) |
-| 2 | [SQLite Pipeline Handover](#-task-2--sqlite-data-pipeline-handover) | Bayan metadata feed | ETL, resource safety | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) ![SQLite](https://img.shields.io/badge/-SQLite-003B57?logo=sqlite&logoColor=white) |
-| 3 | [Distributed Git Workflow](#-task-3--a-modern-distributed-git-workflow) | NexusFlow AI | Version control strategy | ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white) |
-| 4 | [Multilingual Chatbot + Gemini](#-task-4--multilingual-chatbot-strategy--gemini-prototype) | GlobalTech Retail | GenAI, prompting, evaluation | ![Gemini](https://img.shields.io/badge/-Gemini-8E75B2?logo=googlegemini&logoColor=white) |
+| # | Task | Client | Tools |
+|:-:|------|--------|-------|
+| 1 | [Data Processing Refactor](#-task-1--data-processing-refactor) | OmniCore Systems | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) |
+| 2 | [SQLite Pipeline Handover](#-task-2--sqlite-pipeline-handover) | Bayan metadata feed | ![SQLite](https://img.shields.io/badge/-SQLite-003B57?logo=sqlite&logoColor=white) |
+| 3 | [Distributed Git Workflow](#-task-3--distributed-git-workflow) | NexusFlow AI | ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white) |
+| 4 | [Chatbot Strategy + Gemini](#-task-4--chatbot-strategy--gemini-prototype) | GlobalTech Retail | ![Gemini](https://img.shields.io/badge/-Gemini-8E75B2?logo=googlegemini&logoColor=white) |
 
 ---
 
-## 🧹 Task 1 · Refactoring a Data Processing Script
+## 🧹 Task 1 · Data Processing Refactor
 
-> **Client:** OmniCore Systems  
-> **Goal:** Turn a legacy user-ID ingestion script into a modular, fault-tolerant Python pipeline.
-
-### 🔄 How the pipeline flows
+Refactored a legacy user-ID script into a modular, fault-tolerant Python pipeline.
 
 ```mermaid
 flowchart TD
-    S([▶️ Start]) --> I[/"Read next user input"/]
-    I --> Q{"input == 'STOP'?"}
-    Q -- Yes --> E([🛑 Terminate loop])
-    Q -- No --> V{"Valid integer?<br/>try / except ValueError"}
-    V -- No --> W["⚠️ Report error<br/>continue"]
-    W --> I
-    V -- Yes --> P{"process_id():<br/>id % 2 == 0 ?"}
-    P -- Even --> EV["✅ Handle even ID"]
-    P -- Odd --> OD["✅ Handle odd ID"]
-    EV --> I
-    OD --> I
-
-    style S fill:#22C55E,color:#fff
-    style E fill:#EF4444,color:#fff
-    style W fill:#F59E0B,color:#fff
+    A[Read input] --> B{STOP?}
+    B -- Yes --> C[End]
+    B -- No --> D{Valid number?}
+    D -- No --> A
+    D -- Yes --> E[process_id] --> A
 ```
 
-### 📦 Deliverables
-
-| File | What it does |
-|------|--------------|
-| 🐍 **`process_users.py`** | Encapsulates ID parity checks (`% 2 == 0`) in a reusable `process_id()` function, handles invalid strings gracefully with `try/except ValueError`, and controls the loop with `break` / `continue`. |
-| 🖥️ **`console_output.txt`** | Captured terminal output proving valid processing, error skipping, and termination on `'STOP'`. |
-| ✉️ **`email_reply.md`** | Summary report on how the refactor improved readability, reusability (**DRY**), and pipeline stability. |
+- 🐍 **`process_users.py`**: reusable `process_id()` for even/odd checks, `try/except ValueError` for bad input, `break` / `continue` for loop control.
+- 🖥️ **`console_output.txt`**: terminal output showing valid IDs, skipped errors, and exit on `'STOP'`.
+- ✉️ **`email_reply.md`**: summary of the gains in readability, reusability (DRY), and stability.
 
 ---
 
-## 🗄️ Task 2 · SQLite Data Pipeline Handover
+## 🗄️ Task 2 · SQLite Pipeline Handover
 
-> **Goal:** Parse a raw metadata feed, persist the valid rows, and export a clean CSV, without ever leaving the database locked.
-
-### 🔄 Pipeline architecture
+Parsed a raw metadata feed, saved the valid rows, and exported a clean CSV.
 
 ```mermaid
 flowchart LR
-    RAW[("📥 Raw metadata feed")] --> PARSE["🧩 Parse into<br/>dictionaries"]
-    PARSE --> CHECK{"Row valid?"}
-    CHECK -- "✅ 24 valid" --> DB[("🗃️ bayan_metadata.db")]
-    CHECK -- "❌ 2 malformed" --> SKIP["Skipped and logged"]
-    DB --> FILTER["🔎 Filter<br/>active records"]
-    FILTER --> CSV["📄 clean_export.csv<br/>11 records"]
-    DB -.-> FIN["🔒 finally:<br/>close cursor + connection"]
-    CSV -.-> FIN
-
-    style RAW fill:#64748B,color:#fff
-    style DB fill:#003B57,color:#fff
-    style CSV fill:#22C55E,color:#fff
-    style SKIP fill:#F59E0B,color:#fff
-    style FIN fill:#6366F1,color:#fff
+    A[Raw feed] --> B[Parse]
+    B --> C[(bayan_metadata.db)]
+    B --> D[Skipped rows]
+    C --> E[clean_export.csv]
 ```
 
-### 📊 Results at a glance
+| ✅ Valid records | ❌ Malformed rows | 📤 Active records exported |
+|:---:|:---:|:---:|
+| **24** in `bayan_metadata.db` | **2** skipped | **11** in `clean_export.csv` |
 
-| ✅ Valid records | ❌ Malformed rows | 📤 Exported (active) |
-|:---------------:|:----------------:|:--------------------:|
-| **24** → `bayan_metadata.db` | **2** skipped | **11** → `clean_export.csv` |
+CSV columns: `id, language, status, word_count`, with no trailing blank lines.
 
-**Export format:** standard comma-separated columns `id, language, status, word_count`, with no trailing blank lines.
-
-### 🛡️ Error handling & lock prevention
-
-All database and export operations run inside a `try / except` block that catches and logs errors without crashing. A `finally` block then **always** closes the cursor and connection, even when an exception occurs, so the database is never left locked.
-
-```python
-try:
-    # parse → insert → export
-    ...
-except Exception as exc:
-    logger.error("Pipeline error: %s", exc)
-finally:
-    cursor.close()
-    connection.close()   # always runs, so no locked database 🔓
-```
+**Lock prevention:** everything runs in `try / except`, and a `finally` block always closes the cursor and connection, so the database is never left locked.
 
 ---
 
-## 🌿 Task 3 · A Modern Distributed Git Workflow
+## 🌿 Task 3 · Distributed Git Workflow
 
-> **Client:** NexusFlow AI  
-> **Goal:** Propose a migration from a centralized pod to Git and GitHub, with a clear branching model.
-
-### 🌳 Staged release model
+A migration proposal for moving a centralized pod to Git and GitHub.
 
 ```mermaid
 gitGraph
-    commit id: "initial"
+    commit
     branch develop
+    commit
+    branch feature
+    commit
     checkout develop
-    commit id: "setup"
-    branch feature/login
-    checkout feature/login
-    commit id: "add login"
-    commit id: "tests"
-    checkout develop
-    merge feature/login id: "merge login"
-    branch feature/api
-    checkout feature/api
-    commit id: "add api"
-    checkout develop
-    merge feature/api id: "merge api"
+    merge feature
     checkout main
-    merge develop id: "release v1.0" tag: "v1.0"
+    merge develop
 ```
 
-### 📦 Deliverables
-
-| File | What it covers |
-|------|----------------|
-| 📝 **`migration_proposal.md`** | SDLC, Git vs. GitHub, distributed vs. centralized VCS, the 3-stage file lifecycle, Commit IDs, and a daily cheat sheet. |
-| 🖼️ **`branching_strategy_diagram.png`** (or `.pdf` / `.jpg`) | Staged release diagram showing `main`, `develop`, and feature integration. |
-
-### ⚡ Daily cheat sheet
+- 📝 **`migration_proposal.md`**: SDLC, Git vs. GitHub, distributed vs. centralized VCS, the 3-stage file lifecycle, Commit IDs, and a daily cheat sheet.
+- 🖼️ **`branching_strategy_diagram.png`** (or `.pdf` / `.jpg`): staged release diagram of `main`, `develop`, and features.
 
 ```bash
-git pull --rebase     # 1️⃣ sync with the team without noisy merge commits
-git commit            # 2️⃣ snapshot your work
-git push              # 3️⃣ share it with the world 🌍
-```
-
-### 🔁 The 3-stage file lifecycle
-
-```mermaid
-flowchart LR
-    WD["📝 Working<br/>Directory"] -- "git add" --> SA["📦 Staging<br/>Area"]
-    SA -- "git commit" --> LR["🗂️ Local<br/>Repository"]
-    LR -- "git push" --> RR["☁️ Remote<br/>(GitHub)"]
-    RR -- "git pull --rebase" --> WD
-
-    style WD fill:#F59E0B,color:#fff
-    style SA fill:#3B82F6,color:#fff
-    style LR fill:#10B981,color:#fff
-    style RR fill:#181717,color:#fff
+git pull --rebase   # sync with the team
+git commit          # save your work
+git push            # share it
 ```
 
 ---
 
-## 🤖 Task 4 · Multilingual Chatbot Strategy & Gemini Prototype
+## 🤖 Task 4 · Chatbot Strategy + Gemini Prototype
 
-> **Client:** GlobalTech Retail  
-> **Goal:** Draft an executive transition memo and build a negative-prompted prototype using the Gemini API.
-
-### 🧠 Prototype flow
+An executive memo and a negative-prompted Python prototype for GlobalTech Retail.
 
 ```mermaid
-sequenceDiagram
-    autonumber
-    actor U as 👤 Customer
-    participant B as 🐍 gemini_bot_prototype.py
-    participant E as 🔐 Environment (.env)
-    participant G as ✨ Gemini API
-
-    B->>E: Load GEMINI_API_KEY
-    U->>B: Support question
-    B->>B: Apply negative-prompting rules
-    B->>G: generate_content(prompt)
-    alt ✅ Success
-        G-->>B: Response
-        B-->>U: Print answer
-    else ❌ Error
-        G-->>B: Exception
-        B-->>U: Graceful error message
-    end
+flowchart LR
+    A[Customer question] --> B[Prototype script]
+    B --> C[Gemini API]
+    C --> D[Answer]
 ```
 
-### 📊 Dual-track evaluation strategy
+- 📄 **`docs/strategy_memo.md`**: discriminative vs. generative models, negative prompting, and dual-track evaluation (BLEU for translation; Human-in-the-Loop and A/B testing for chat).
+- 🐍 **`src/gemini_bot_prototype.py`**: loads `GEMINI_API_KEY` from the environment, applies negative prompting rules, wraps `generate_content` in `try/except`.
+- 🗂️ **`data/sample_translations-csv.csv`**: 20 English-to-French support rows for BLEU evaluation context.
+- 🔑 **`.env.example`**: template for environment variables (keep real secrets in `.env`).
 
-```mermaid
-flowchart TD
-    M["🌍 Multilingual Chatbot"] --> T["🔤 Translation quality"]
-    M --> C["💬 Chat quality"]
-    T --> BLEU["📏 BLEU score"]
-    C --> HITL["🧑‍⚖️ Human-in-the-Loop"]
-    C --> AB["🧪 A/B testing"]
-
-    style M fill:#8B5CF6,color:#fff
-    style T fill:#3B82F6,color:#fff
-    style C fill:#10B981,color:#fff
-```
-
-### 📦 Deliverables
-
-| File | What it does |
-|------|--------------|
-| 📄 **`docs/strategy_memo.md`** | Compares discriminative vs. generative models, defines negative prompting, and outlines dual-track evaluation (BLEU for translation; Human-in-the-Loop and A/B testing for chat). |
-| 🐍 **`src/gemini_bot_prototype.py`** | Loads `GEMINI_API_KEY` from the environment, applies negative prompting rules, wraps `generate_content` in `try/except`, and prints the response. |
-| 🗂️ **`data/sample_translations-csv.csv`** | 20 English → French support rows (`source_english_text`, `reference_french_translation`, `machine_generated_translation`) for BLEU evaluation context. |
-| 🔑 **`.env.example`** | Template for required environment variables. Keep real secrets in `.env`. |
-
-### ▶️ Run it yourself
+**Run it:**
 
 ```bash
-# 1. Install the SDK
 pip install google-generativeai
-
-# 2. Configure your key
-cp .env.example .env        # then add your GEMINI_API_KEY
-
-# 3. Launch the prototype
+cp .env.example .env     # add your GEMINI_API_KEY
 python src/gemini_bot_prototype.py
 ```
 
 > [!NOTE]
-> Tested with `gemini-3.5-flash-lite`. The `google.generativeai` package logs a deprecation `FutureWarning`, so consider migrating to the newer Google GenAI SDK.
+> Tested with `gemini-3.5-flash-lite`. `google.generativeai` logs a deprecation `FutureWarning`.
 
 > [!WARNING]
-> Never commit your real `.env` file. Only `.env.example` belongs in version control. 🔒
-
----
-
-## 🎯 Key Skills Demonstrated
-
-| 🧩 Area | 💡 What I practiced |
-|---------|--------------------|
-| **Clean Code** | Modular functions, DRY principle, readable control flow |
-| **Error Handling** | `try / except / finally`, graceful failure, resource safety |
-| **Data Engineering** | Parsing, validation, SQLite persistence, CSV export |
-| **DevOps & Collaboration** | Git/GitHub workflows, branching strategy, rebase-based sync |
-| **Generative AI** | Negative prompting, Gemini API, BLEU / HITL / A-B evaluation |
-| **Communication** | Executive memos, proposals, and handover documentation |
+> Never commit your real `.env` file.
 
 ---
 
 <div align="center">
 
-### 🌟 Thanks for stopping by!
+⭐ Thanks for stopping by!
 
-If you found something useful, a ⭐ on the repo is always appreciated.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:6366F1&height=120&section=footer" alt="footer wave"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:6366F1&height=100&section=footer" alt="footer"/>
 
 </div>
