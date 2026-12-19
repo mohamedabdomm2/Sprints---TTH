@@ -1,4 +1,5 @@
 import os
+import sys
 import google.generativeai as genai
 
 def run_chatbot_prototype(user_query: str):
@@ -17,7 +18,8 @@ def run_chatbot_prototype(user_query: str):
 
     api_key = os.environ.get("GEMINI_API_KEY")
     if not api_key:
-        raise ValueError("Missing GEMINI_API_KEY environment variable. Set it in .env or your shell.")
+        print("Error: GEMINI_API_KEY is not set. Add it to your .env file or set it in your shell, then run the script again.")
+        sys.exit(1)
 
     # Configure the SDK with the retrieved key
     genai.configure(api_key=api_key)
@@ -27,17 +29,10 @@ def run_chatbot_prototype(user_query: str):
     
     system_instruction = """
     You are a professional customer service assistant for GlobalTech Retail.
-    
-    # Negative prompting rules (explicitly constrain unwanted behaviors):
-    # - Prevents casual/unprofessional phrasing that erodes brand trust.
     - Do not use slang, idioms, or overly casual language.
-    # - Prevents toxic or hostile replies when handling angry customers.
     - Do not use profanity, insults, or sarcastic remarks.
-    # - Prevents unauthorized legal guidance or liability statements.
     - Do not provide legal advice, interpret consumer law, or explain how to sue the company.
-    # - Prevents fabricating policies, warranties, or compensation promises.
     - Do not invent refund guarantees, timelines, or unverified technical diagnostics.
-    # - Keeps responses de-escalated and action-oriented.
     - Do not mirror the user's anger or argue with customer complaints.
     """
     
@@ -53,7 +48,6 @@ def run_chatbot_prototype(user_query: str):
             
     except Exception as e:
         print(f"An error occurred: {e}")
-        print("Please ensure your API key is configured correctly and you have completed all TODOs.")
 
 if __name__ == "__main__":
     # A challenging sample query from a disgruntled GlobalTech customer.
