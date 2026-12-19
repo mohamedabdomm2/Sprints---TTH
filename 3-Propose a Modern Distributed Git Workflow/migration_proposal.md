@@ -30,8 +30,7 @@ In a centralized system, one server holds the only complete history and engineer
 
 In short: Git tracks your code locally; GitHub is where we share it, review it, and keep the team's central remote copy. Git can be used without GitHub, but GitHub depends on Git.
 
-
-3. **Commit (local repository).** A permanent snapshot of everything in the staging area, stored in your local `.git` history with a message and author. Each commit receives a unique **Commit ID**—a short alphanumeric fingerprint such as `a1b2c3d`—so anyone can reference, inspect, or revert to that exact point in history. Commits are saved locally until you push them to GitHub.
+**Commit (local repository).** A permanent snapshot of everything in the staging area, stored in your local `.git` history with a message and author. Each commit receives a unique **Commit ID**—a short alphanumeric fingerprint such as `a1b2c3d`—so anyone can reference, inspect, or revert to that exact point in history. Commits are saved locally until you push them to GitHub.
 
 ## Daily Git Workflow (Cheat Sheet)
 
